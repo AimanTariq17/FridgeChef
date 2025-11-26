@@ -1,0 +1,9 @@
+{
+  "name": "FridgeChef AI",
+  "description": "Smart fridge analyzer that suggests recipes, calculates nutrition, and finds nearby restaurants in English and Roman Urdu.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
